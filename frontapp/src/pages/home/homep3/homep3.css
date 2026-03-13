@@ -1,0 +1,35 @@
+
+
+.p3{
+    height: 35vh;
+    /* background-color: rgb(208, 255, 0); */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.p3div{
+    height: 70%;
+    width: 22%;
+    /* background-color: brown; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.right{
+    /* background-color: blue; */
+    width: 60%;
+}
+
+.left{
+    /* background-color: aqua; */
+    height: 45%;
+}
+
+.gray{
+    color: #555555;
+}

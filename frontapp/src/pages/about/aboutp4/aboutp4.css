@@ -1,0 +1,48 @@
+
+
+.aboutp4{
+    
+    /* background-color: aquamarine; */
+    padding-top: 40px;
+}
+
+.comments{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.comment{
+    width: 60%;
+    height: 25vh;
+    /* background-color: rgb(200, 255, 0); */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    gap: 30px;
+}
+
+.commentimg{
+    height: 100%;
+    width: 100%;
+    border-radius: 100%;
+    
+}
+
+.leftcomment{
+    /* background-color: brown; */
+    width: 23%;
+    height: 100%;
+}
+
+.rightcomment{
+    /* background-color: blue; */
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}

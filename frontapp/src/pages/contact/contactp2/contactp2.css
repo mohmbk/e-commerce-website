@@ -1,0 +1,93 @@
+
+
+.contactp2{
+    height: 100vh;
+    background-color: #00ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.contactdiv{
+    height: 80%;
+    width: 100%;
+    background-color: brown;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.contactleft{
+    height: 100%;
+    width: 55%;
+    background-color: blue;
+}
+
+
+.inputdiv{
+    height: 70%;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center ;
+    align-items: start;
+    gap: 20px;
+    
+}
+
+.inpdiv{
+    height: 20%;
+    width: 90%;
+    background-color: yellow;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.khra{
+    height: 100%;
+    width: 48%;
+    background-color: brown;
+}
+
+.input{
+    height: 60%;
+    width: 100%;
+}
+
+.message{
+    height: 60%;
+    width: 90%;
+    background-color: yellow;
+}
+
+.input2{
+    height: 80%;
+    width: 100%;
+}
+
+.contactbtn{
+    height: 8%;
+    width: 15%;
+    color: white;
+    background-color: #024E82;
+}
+
+.contactright{
+    height: 100%;
+    width: 35%;
+    background-color: yellow;
+}
+
+
+
+
+
+.span2{
+    color: #555555;
+}

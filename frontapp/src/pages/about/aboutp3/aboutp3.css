@@ -1,0 +1,40 @@
+
+
+.aboutp3{
+    height: 90vh;
+    background-color: #FBFBFB;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.foundercontainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 70%;
+    width: 95%;
+    /* background-color: aqua; */
+}
+
+.founder{
+    height: 80%;
+    width: 24%;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.founderimg{
+    height: 90%;
+    width: 100%;
+}
+
+.exept2{
+    font-size: larger;
+}

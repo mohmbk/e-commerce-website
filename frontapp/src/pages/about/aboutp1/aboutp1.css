@@ -1,0 +1,21 @@
+
+
+.aboutp1{
+     height: 50vh; 
+      background-image: url(/aboutp1.jpg); 
+     background-position: center;
+    background-size: cover; 
+    display: flex;
+    justify-content: start;
+    align-items:end;
+    padding-left: 35px;
+    padding-bottom: 35px;
+    
+ 
+}
+
+.abouttittle{
+    color: white; 
+    font-weight: 400;
+    ;
+}
